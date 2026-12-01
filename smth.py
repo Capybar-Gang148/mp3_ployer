@@ -25,16 +25,6 @@ email_entry.grid(row=1, column=1, padx=5, pady=5)
 
 tk.Button(window, text="Submit").grid(row=2, column=0, columnspan=2, pady=10)
 
-label = tk.Label(
-    window,
-    text="Welcome!",
-    font=("Arial", 18, "bold"),
-    fg="white",          # text color
-    bg="#2b6cb0",        # background color
-    padx=20, pady=10,    # space inside the label
-)
-label.pack(pady=10)
-
 pygame.mixer.init()
 pygame.mixer.music.load("I'm flying highhhhh.mp3")
 pygame.mixer.music.play()
