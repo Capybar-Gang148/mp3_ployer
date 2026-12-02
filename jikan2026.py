@@ -13,27 +13,27 @@ anime_list = data["data"]   # a list of 25 anime (each one is a dictionary)
 # Print the title and score of every anime with a score
 # greater than 9.0. Then print how many there were.
 # ------------------------------------------------------------
-# def show_items(anime_list):
-#     good_stuff = 0
-#     for item in (anime_list):
-#         if item["score"] > 9:
-#             print(f"{item['title']}")
-#             good_stuff += 1
-#     print(f"{good_stuff} animes that have a rating above 9.00")
-# show_items(anime_list)
+def show_items(anime_list):
+    good_stuff = 0
+    for item in (anime_list):
+        if item["score"] > 9:
+            print(f"{item['title']}")
+            good_stuff += 1
+    print(f"{good_stuff} animes that have a rating above 9.00")
+show_items(anime_list)
 
 # ------------------------------------------------------------
 # Q2. Accumulator
 # Calculate and print the average score of all the anime
 # in the list. Round the answer to 2 decimal places.
 # ------------------------------------------------------------
-def average(anime_list):
-    total = 0
-    for anime in anime_list:
-        total += anime["score"]
-    avg = total / len(anime_list)
-    print(round(avg,2))
-average(anime_list)
+# def average(anime_list):
+#     total = 0
+#     for anime in anime_list:
+#         total += anime["score"]
+#     avg = total / len(anime_list)
+#     print(round(avg,2))
+# average(anime_list)
 
 
 
